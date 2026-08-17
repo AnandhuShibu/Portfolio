@@ -6,6 +6,7 @@ function Navbar() {
   const navItems = [
     { name: "Home", path: "/" },
     { name: "Skills", path: "/skills" },
+    { name: "Experience", path: "/experience" },
     { name: "Projects", path: "/projects" },
     { name: "Contact", path: "/contact" },
   ];
