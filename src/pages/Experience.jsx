@@ -6,10 +6,22 @@ import Footer from "../components/Footer";
 function Experience() {
   const experiences = [
     {
+      company: "IT Professionals Co-operative Society Ltd (ITPCOS)",
+      position: "Full Stack Developer",
+      duration: "September 2026 - Present",
+      location: "Thiruvananthapuram (On-site)",
+      description: [
+        "Developed and maintained full-stack web applications using Python Django, PHP Laravel and React",
+        "Optimized database queries and improved application performance",
+      ],
+      technologies: ["Python", "Django", "PHP", "Laravel", "MySQL", "ORM"],
+      logo: "itpcos_logo.jpg",
+    },
+    {
       company: "Decasync Innovations Private Limited",
       position: "Full Stack Developer",
-      duration: "July 2025 - Present",
-      location: "Remote",
+      duration: "July 2025 - September 2026",
+      location: "Kochi (Remote)",
       description: [
         "Developed and maintained full-stack web applications using Python Django, PHP Laravel and React",
         "Implemented RESTful APIs and integrated third-party services",
